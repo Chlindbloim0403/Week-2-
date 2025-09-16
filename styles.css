@@ -1,0 +1,59 @@
+body {
+    background-color: #eeeeee;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* --- ELEMENTS --- */
+
+h1 {
+    text-decoration: underline;
+}
+
+h3 {
+    font-style: italic;
+    background-color: #3c7390;
+    width: max-content;
+    padding: 5px;
+}
+
+/* ---NAV --- */
+
+.navbar {
+    background-color: rgb(39, 39, 111);
+    padding: 0.90em;
+}
+
+.nav div {
+    display: flex;
+    flex-wrap: none;
+    justify-content: flex-start;
+}
+
+.nav a {
+color: white;
+text-decoration: none;
+margin-right: 1em;
+font-size: 24px;
+box-shadow: 2px 1px rgb(253, 253, 253);
+}
+
+.navbar a:hover {
+    color:aqua;
+}
+
+.navbar a:active {
+    border-color:green;
+    border-radius: 50%;
+}
+
+/* IMAGE LIST INDEX */
+
+#FavoriteThings {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+
+
+
